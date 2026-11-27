@@ -5,7 +5,7 @@ Trabajo Práctico – Segundo Parcial. Hecho con **Vue 3 + Vite**, **Vue Router*
 
 ## Integrantes
 
-| Integrante | Rol |
+| Integrantes
 | --- | --- |
 | Vazquez joaquin
 | Jime emilio
@@ -119,3 +119,5 @@ src/
 ## Créditos
 
 Datos de [AniList](https://anilist.co). Tipografías: Dela Gothic One y DM Sans. Proyecto académico.
+
+
