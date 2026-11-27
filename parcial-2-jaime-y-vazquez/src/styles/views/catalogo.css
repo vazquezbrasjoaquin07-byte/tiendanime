@@ -1,0 +1,30 @@
+
+.catalogo__controles {
+  display: grid;
+  gap: var(--e4);
+}
+
+.catalogo__resultados {
+  margin-top: var(--e6);
+}
+
+.catalogo__conteo {
+  margin-bottom: var(--e4);
+  font-size: 0.95rem;
+  color: var(--tinta-suave);
+}
+
+.catalogo__mas {
+  display: flex;
+  justify-content: center;
+  margin-top: var(--e6);
+}
+
+.catalogo__mas .estado {
+  width: 100%;
+}
+
+.catalogo__fin {
+  font-weight: 700;
+  color: var(--tinta-suave);
+}

@@ -1,0 +1,29 @@
+
+.favoritos__acciones {
+  display: flex;
+  justify-content: flex-end;
+  margin-bottom: var(--e4);
+}
+
+.favoritos__confirmar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: flex-end;
+  gap: var(--e2) var(--e3);
+  padding: 0.5rem 0.9rem;
+  font-weight: 700;
+  background: var(--amarillo-claro);
+  border: 2px solid var(--tinta);
+  border-radius: var(--radio);
+}
+
+.favoritos__grilla .grilla__item {
+  display: flex;
+  flex-direction: column;
+  gap: var(--e2);
+}
+
+.favoritos__quitar {
+  width: 100%;
+}

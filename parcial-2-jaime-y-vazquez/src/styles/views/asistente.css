@@ -1,0 +1,116 @@
+
+.aviso-config {
+  margin-bottom: var(--e5);
+  padding: var(--e3) var(--e4);
+  background: var(--amarillo-claro);
+  border: var(--borde);
+  border-radius: var(--radio);
+  box-shadow: var(--sombra-chica);
+}
+
+.chat {
+  display: grid;
+  gap: var(--e4);
+}
+
+.chat__contexto {
+  font-size: 0.88rem;
+  color: var(--tinta-suave);
+}
+
+.chat__mensajes {
+  display: grid;
+  gap: var(--e5);
+  min-height: 14rem;
+  padding: var(--e4);
+  background: var(--papel-oscuro);
+  border: var(--borde);
+  border-radius: var(--radio);
+}
+
+.chat__bienvenida {
+  display: grid;
+  gap: var(--e3);
+}
+
+.chat__bienvenida-titulo {
+  font-family: var(--fuente-titulo);
+  font-size: 1.4rem;
+}
+
+.sugerencias {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--e2);
+}
+
+.sugerencia {
+  min-height: 2.5rem;
+  padding: 0.35rem 0.9rem;
+  font-size: 0.92rem;
+  font-weight: 700;
+  text-align: left;
+  background: var(--blanco);
+  border: 2px solid var(--tinta);
+  border-radius: 999px;
+  box-shadow: 2px 2px 0 var(--tinta);
+  transition: transform var(--transicion), background var(--transicion);
+}
+
+.sugerencia:hover:not(:disabled) {
+  background: var(--amarillo);
+  transform: translate(-2px, -2px);
+}
+
+.sugerencia:disabled {
+  cursor: not-allowed;
+  opacity: 0.55;
+}
+
+.chat__final {
+  height: 1px;
+}
+
+.chat__form {
+  display: grid;
+  gap: var(--e2);
+  padding: var(--e3);
+  background: var(--blanco);
+  border: var(--borde);
+  border-radius: var(--radio);
+  box-shadow: var(--sombra);
+}
+
+.chat__entrada {
+  width: 100%;
+  min-height: 4.2rem;
+  padding: 0.6rem 0.8rem;
+  line-height: 1.5;
+  resize: vertical;
+  background: var(--papel);
+  border: 2px solid var(--tinta);
+  border-radius: var(--radio);
+}
+
+.chat__entrada:disabled {
+  cursor: not-allowed;
+  opacity: 0.6;
+}
+
+.chat__pie {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--e3);
+}
+
+.chat__contador {
+  font-size: 0.8rem;
+  color: var(--tinta-suave);
+}
+
+@media (min-width: 768px) {
+  .chat__mensajes {
+    padding: var(--e5);
+  }
+}

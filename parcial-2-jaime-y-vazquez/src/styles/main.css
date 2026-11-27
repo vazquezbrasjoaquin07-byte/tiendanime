@@ -1,0 +1,18 @@
+
+@import './tokens.css';
+@import './base.css';
+@import './animations.css';
+@import './layout.css';
+
+@import './components/botones.css';
+@import './components/tarjetas.css';
+@import './components/formularios.css';
+@import './components/estados.css';
+@import './components/avisos.css';
+@import './components/chat.css';
+
+@import './views/inicio.css';
+@import './views/catalogo.css';
+@import './views/detalle.css';
+@import './views/favoritos.css';
+@import './views/asistente.css';
